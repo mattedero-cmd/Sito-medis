@@ -197,6 +197,7 @@ PAGES = [
     },
     {
         "slug": "pulizia-vetri-trentino",
+        "images": [{"@type": "ImageObject", "contentUrl": "https://medistn.it/img/lavori/pulizia-vetrate-terrazza-ristorante-montagna.jpg", "name": "Vetrate scorrevoli di un ristorante in quota", "description": "Vetrate scorrevoli pulite sulla terrazza di un ristorante di montagna, con le montagne riflesse nel vetro", "width": 1600, "height": 1200, "creator": {"@type": "Person", "name": "Matteo Deromedis"}, "copyrightHolder": {"@type": "Organization", "name": "MediS"}}, {"@type": "ImageObject", "contentUrl": "https://medistn.it/img/lavori/pulizia-vetrata-timpano-baita.jpg", "name": "Vetrata del timpano, un lavoro in quota", "description": "Grande vetrata triangolare del timpano di una baita in pietra, pulita in quota", "width": 1200, "height": 1600, "creator": {"@type": "Person", "name": "Matteo Deromedis"}, "copyrightHolder": {"@type": "Organization", "name": "MediS"}}, {"@type": "ImageObject", "contentUrl": "https://medistn.it/img/lavori/pulizia-vetrate-scorrevoli-ristorante-giardino.jpg", "name": "Vetrate sul dehors di un ristorante", "description": "Grandi vetrate scorrevoli pulite di un ristorante con dehors e giardino", "width": 1600, "height": 1200, "creator": {"@type": "Person", "name": "Matteo Deromedis"}, "copyrightHolder": {"@type": "Organization", "name": "MediS"}}, {"@type": "ImageObject", "contentUrl": "https://medistn.it/img/lavori/pulizia-vetrata-scorrevole-tutto-vetro.jpg", "name": "Vetrata a tutta altezza senza telaio", "description": "Vetrata scorrevole a tutta altezza senza telaio, pulita, affacciata sulle montagne", "width": 1200, "height": 1600, "creator": {"@type": "Person", "name": "Matteo Deromedis"}, "copyrightHolder": {"@type": "Organization", "name": "MediS"}}, {"@type": "ImageObject", "contentUrl": "https://medistn.it/img/lavori/pulizia-vetrate-verande-circolo-tennis.jpg", "name": "Verande vetrate di un circolo tennis", "description": "Verande vetrate della club house di un circolo tennis, pulite", "width": 1600, "height": 1200, "creator": {"@type": "Person", "name": "Matteo Deromedis"}, "copyrightHolder": {"@type": "Organization", "name": "MediS"}}, {"@type": "ImageObject", "contentUrl": "https://medistn.it/img/lavori/pulizia-parete-vetrata-interna.jpg", "name": "Parete vetrata interna", "description": "Parete vetrata interna con telaio scuro, pulita senza aloni", "width": 1200, "height": 1600, "creator": {"@type": "Person", "name": "Matteo Deromedis"}, "copyrightHolder": {"@type": "Organization", "name": "MediS"}}],
         "place": "Trentino",
         "h1": "Pulizia vetri e vetrate per aziende in Trentino",
         "badge": "Metodo classico e lavori in quota",
@@ -215,6 +216,8 @@ PAGES = [
                 "Facciate vetrate e ingressi di rappresentanza di sedi aziendali",
                 "Infissi e binari, su richiesta",
             ])),
+            ("Alcuni lavori", p("Ristoranti in quota, baite, circoli sportivi e pareti interne: alcune delle vetrate che ho pulito in Trentino.") + "\n" +
+             '      <div class="gallery" id="lavori">\n' + "        <figure class=\"gallery__item\"><picture><source type=\"image/webp\" srcset=\"img/lavori/pulizia-vetrate-terrazza-ristorante-montagna-800.webp 800w, img/lavori/pulizia-vetrate-terrazza-ristorante-montagna.webp 1600w\" sizes=\"(min-width: 760px) 360px, 50vw\" /><img src=\"img/lavori/pulizia-vetrate-terrazza-ristorante-montagna.jpg\" width=\"1600\" height=\"1200\" alt=\"Vetrate scorrevoli pulite sulla terrazza di un ristorante di montagna, con le montagne riflesse nel vetro\" loading=\"eager\" decoding=\"async\" /></picture><figcaption>Vetrate scorrevoli di un ristorante in quota</figcaption></figure>\n        <figure class=\"gallery__item\"><picture><source type=\"image/webp\" srcset=\"img/lavori/pulizia-vetrata-timpano-baita-800.webp 800w, img/lavori/pulizia-vetrata-timpano-baita.webp 1200w\" sizes=\"(min-width: 760px) 360px, 50vw\" /><img src=\"img/lavori/pulizia-vetrata-timpano-baita.jpg\" width=\"1200\" height=\"1600\" alt=\"Grande vetrata triangolare del timpano di una baita in pietra, pulita in quota\" loading=\"lazy\" decoding=\"async\" /></picture><figcaption>Vetrata del timpano, un lavoro in quota</figcaption></figure>\n        <figure class=\"gallery__item\"><picture><source type=\"image/webp\" srcset=\"img/lavori/pulizia-vetrate-scorrevoli-ristorante-giardino-800.webp 800w, img/lavori/pulizia-vetrate-scorrevoli-ristorante-giardino.webp 1600w\" sizes=\"(min-width: 760px) 360px, 50vw\" /><img src=\"img/lavori/pulizia-vetrate-scorrevoli-ristorante-giardino.jpg\" width=\"1600\" height=\"1200\" alt=\"Grandi vetrate scorrevoli pulite di un ristorante con dehors e giardino\" loading=\"lazy\" decoding=\"async\" /></picture><figcaption>Vetrate sul dehors di un ristorante</figcaption></figure>\n        <figure class=\"gallery__item\"><picture><source type=\"image/webp\" srcset=\"img/lavori/pulizia-vetrata-scorrevole-tutto-vetro-800.webp 800w, img/lavori/pulizia-vetrata-scorrevole-tutto-vetro.webp 1200w\" sizes=\"(min-width: 760px) 360px, 50vw\" /><img src=\"img/lavori/pulizia-vetrata-scorrevole-tutto-vetro.jpg\" width=\"1200\" height=\"1600\" alt=\"Vetrata scorrevole a tutta altezza senza telaio, pulita, affacciata sulle montagne\" loading=\"lazy\" decoding=\"async\" /></picture><figcaption>Vetrata a tutta altezza senza telaio</figcaption></figure>\n        <figure class=\"gallery__item\"><picture><source type=\"image/webp\" srcset=\"img/lavori/pulizia-vetrate-verande-circolo-tennis-800.webp 800w, img/lavori/pulizia-vetrate-verande-circolo-tennis.webp 1600w\" sizes=\"(min-width: 760px) 360px, 50vw\" /><img src=\"img/lavori/pulizia-vetrate-verande-circolo-tennis.jpg\" width=\"1600\" height=\"1200\" alt=\"Verande vetrate della club house di un circolo tennis, pulite\" loading=\"lazy\" decoding=\"async\" /></picture><figcaption>Verande vetrate di un circolo tennis</figcaption></figure>\n        <figure class=\"gallery__item\"><picture><source type=\"image/webp\" srcset=\"img/lavori/pulizia-parete-vetrata-interna-800.webp 800w, img/lavori/pulizia-parete-vetrata-interna.webp 1200w\" sizes=\"(min-width: 760px) 360px, 50vw\" /><img src=\"img/lavori/pulizia-parete-vetrata-interna.jpg\" width=\"1200\" height=\"1600\" alt=\"Parete vetrata interna con telaio scuro, pulita senza aloni\" loading=\"lazy\" decoding=\"async\" /></picture><figcaption>Parete vetrata interna</figcaption></figure>\n" + '      </div>'),
             ("Pulizia del vetro con il metodo classico", p(
                 "Da terra e dove arrivo con la scala lavoro con vello e tergivetro: il vello scioglie lo sporco, il "
                 "tergivetro lo porta via. È il metodo classico, quello che garantisce il risultato migliore su vetrine e "
@@ -391,6 +394,7 @@ def jsonld(page):
         ],
         "audience": {"@type": "BusinessAudience", "name": "Negozi, showroom, hotel, ristoranti e aziende"},
         "url": f'{SITE}/{page["slug"]}.html',
+        **({"image": page["images"]} if page.get("images") else {}),
         **({"hasOfferCatalog": {"@type": "OfferCatalog", "name": page["h1"], "itemListElement": [
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": o}} for o in page["offers"]]}}
            if page.get("offers") else {}),
@@ -432,13 +436,17 @@ def main():
             f.write(REDIRECT.replace("__SITE__", SITE))
         print("rimando", slug + ".html")
 
-    urls = [(f"{SITE}/", "1.0")] + [(f'{SITE}/{p["slug"]}.html', "0.8") for p in PAGES]
+    imgs = {p["slug"]: [i["contentUrl"] for i in p.get("images", [])] for p in PAGES}
+    home_imgs = next((imgs[k] for k in imgs if imgs[k]), [])
+    urls = [(f"{SITE}/", "1.0", home_imgs)] + [(f'{SITE}/{p["slug"]}.html', "0.8", imgs[p["slug"]]) for p in PAGES]
     items = "\n".join(
         f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{TODAY}</lastmod>\n    <changefreq>monthly</changefreq>\n"
-        f"    <priority>{pr}</priority>\n  </url>" for u, pr in urls)
+        f"    <priority>{pr}</priority>\n"
+        + "".join(f"    <image:image><image:loc>{i}</image:loc></image:image>\n" for i in im)
+        + "  </url>" for u, pr, im in urls)
     with open("sitemap.xml", "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
-                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
                 f"{items}\n</urlset>\n")
     print("scritta sitemap.xml")
 
