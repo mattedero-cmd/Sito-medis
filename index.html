@@ -444,6 +444,7 @@
       transition: border-color .15s ease;
     }
     .modal__ig:hover { border-color: var(--accent); }
+    .modal__ig[hidden] { display: none; }
     .modal__ig svg { width: 22px; height: 22px; color: var(--accent); }
     .modal__cta { display: flex; align-items: center; justify-content: center; margin-top: 12px; min-height: 52px; border-radius: 14px; background: var(--accent); white-space: nowrap; color: var(--on-accent); font-weight: 700; text-decoration: none; }
     .faq__a a, .about__text a, .limits a { color: var(--accent); font-weight: 600; }
@@ -1019,7 +1020,8 @@
         linkText: "Scopri come pulisco i vetri",
         icon: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/>',
         desc: "Pulizia professionale di grandi vetrate, vetrine, ingressi e facciate in vetro per negozi, showroom, hotel e aziende. Metodo classico con vello e tergivetro e bordi rifiniti; nei lavori in quota aste ad acqua demineralizzata fino al secondo piano. Su richiesta infissi e binari, rimozione di adesivi e decalcificazione del vetro.",
-        gallery: [{"src": "img/lavori/pulizia-vetrate-terrazza-ristorante-montagna-800.webp", "alt": "Vetrate scorrevoli pulite sulla terrazza di un ristorante di montagna, con le montagne riflesse nel vetro"}, {"src": "img/lavori/pulizia-vetrata-timpano-baita-800.webp", "alt": "Grande vetrata triangolare del timpano di una baita in pietra, pulita in quota"}, {"src": "img/lavori/pulizia-vetrate-scorrevoli-ristorante-giardino-800.webp", "alt": "Grandi vetrate scorrevoli pulite di un ristorante con dehors e giardino"}, {"src": "img/lavori/pulizia-vetrata-scorrevole-tutto-vetro-800.webp", "alt": "Vetrata scorrevole a tutta altezza senza telaio, pulita, affacciata sulle montagne"}]
+        gallery: [{"src": "img/lavori/pulizia-vetrate-terrazza-ristorante-montagna-800.webp", "alt": "Vetrate scorrevoli pulite sulla terrazza di un ristorante di montagna, con le montagne riflesse nel vetro"}, {"src": "img/lavori/pulizia-vetrata-timpano-baita-800.webp", "alt": "Grande vetrata triangolare del timpano di una baita in pietra, pulita in quota"}, {"src": "img/lavori/pulizia-vetrate-scorrevoli-ristorante-giardino-800.webp", "alt": "Grandi vetrate scorrevoli pulite di un ristorante con dehors e giardino"}, {"src": "img/lavori/pulizia-vetrata-scorrevole-tutto-vetro-800.webp", "alt": "Vetrata scorrevole a tutta altezza senza telaio, pulita, affacciata sulle montagne"}, {"src": "img/lavori/pulizia-vetrate-verande-circolo-tennis-800.webp", "alt": "Verande vetrate della club house di un circolo tennis, pulite"}, {"src": "img/lavori/pulizia-parete-vetrata-interna-800.webp", "alt": "Parete vetrata interna con telaio scuro, pulita senza aloni"}],
+        noInstagram: true
       },
       {
         title: "Riqualificazione interni",
@@ -1066,6 +1068,7 @@
       const more = document.getElementById('modalMore');
       if (s.link) { more.href = s.link; more.textContent = s.linkText; more.hidden = false; } else { more.hidden = true; }
       igEl.href = INSTAGRAM_URL;
+      igEl.hidden = !!s.noInstagram;
       if (s.gallery && s.gallery.length) {
         galleryEl.className = '';
         galleryEl.innerHTML = '<div class="modal__gallery-grid">' +
