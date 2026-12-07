@@ -437,7 +437,7 @@ def main():
         print("rimando", slug + ".html")
 
     imgs = {p["slug"]: [i["contentUrl"] for i in p.get("images", [])] for p in PAGES}
-    home_imgs = next((imgs[k] for k in imgs if imgs[k]), [])
+    home_imgs = []  # in homepage le foto sono solo nella finestra del servizio
     urls = [(f"{SITE}/", "1.0", home_imgs)] + [(f'{SITE}/{p["slug"]}.html', "0.8", imgs[p["slug"]]) for p in PAGES]
     items = "\n".join(
         f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{TODAY}</lastmod>\n    <changefreq>monthly</changefreq>\n"
