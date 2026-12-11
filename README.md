@@ -46,6 +46,15 @@ interni** e **pellicole per vetri**.
 Il pulsante «Lascia una recensione» usa il link del Profilo Google (`REVIEW_URL` nello script in fondo a `index.html`).
 La cartella `prove/` contiene le proposte alternative e non viene pubblicata.
 
+## Privacy e richieste esterne
+
+- Font Poppins serviti dal dominio (`fonts/`, licenza SIL OFL in `fonts/OFL.txt`): nessuna richiesta a Google.
+- Nessun cookie, nessuna statistica o tracciamento: il banner dei cookie non serve.
+- Unica richiesta esterna all'apertura: il contatore dei metri quadri al gestionale (`medis-zeta.vercel.app`).
+- Le foto di Wikipedia dei paragoni si caricano solo dopo il tocco su «Mostra la foto».
+- Informativa: `privacy.html`, collegata dal fondo di ogni pagina. Va aggiornata se si aggiungono
+  moduli, statistiche, mappe o video incorporati.
+
 ## Dati attività
 
 - **Titolare:** Deromedis Matteo

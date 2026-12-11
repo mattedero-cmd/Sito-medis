@@ -136,6 +136,8 @@
   const tragTitolo = el('mqTragTitolo');
   const tutti = el('mqTutti');
   const REDUCE = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fotoBtn = el('mqFotoBtn');
+  let fotoOk = false;
 
   let totale = 0;
   let lista = [];
@@ -158,6 +160,16 @@
     const mio = ++giro;
     quanto.textContent = frase(totale, s);
     nota.textContent = `${s.nome.charAt(0).toUpperCase()}${s.nome.slice(1)}: ${s.nota}.`;
+    // La foto arriva da Wikipedia: si carica solo dopo che il visitatore l'ha chiesta.
+    if (!fotoOk) {
+      fig.classList.remove('is-loading');
+      fig.classList.add('no-foto');
+      img.removeAttribute('src');
+      credito.hidden = true;
+      fotoBtn.hidden = false;
+      return;
+    }
+    fotoBtn.hidden = true;
     fig.classList.add('is-loading');
     fig.classList.remove('no-foto');
     const f = await fotoDi(s);
@@ -292,6 +304,11 @@
       numero.textContent = fmt(totale);
     }
   }
+
+  fotoBtn.addEventListener('click', () => {
+    fotoOk = true;
+    if (lista.length) mostra(lista[indice]);
+  });
 
   altro.addEventListener('click', () => {
     if (lista.length < 2) return;
